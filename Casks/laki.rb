@@ -1,6 +1,6 @@
 cask "laki" do
-  version "0.102.0"
-  sha256 "e017b78b11158bb22ef1a362094a370cc3a19ba8fbb503ebc43177773da3f4cd"
+  version "0.103.0"
+  sha256 "1ca93fa691bea31415e5adc460965caef9bded15a1e910dc55773f3a80dc4836"
 
   url "https://github.com/igorkasyanchuk/laki-releases/releases/download/v#{version}/Laki-#{version}-arm64.dmg"
   name "Laki"
