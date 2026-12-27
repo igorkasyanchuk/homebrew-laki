@@ -1,9 +1,9 @@
 cask "laki" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.112.0"
-  sha256 arm:   "602a1de8b3c09daf183f4d2a463e59031d2a9f804796a7e45438d8ed95c1d54f",
-         intel: "22c85f9f78af7caecc080df5ac9debe6c915d23d959b3922bff4fa256a1b9d42"
+  version "0.113.0"
+  sha256 arm:   "e560318b59295eaa679d590831ce6201b54e3eb9cbd0391ea2f1512168ae7680",
+         intel: "41b728da1c750f87642c97631c4616a50f57118589f1bed9bd9600b151a58cb9"
 
   url "https://github.com/igorkasyanchuk/laki-releases/releases/download/v#{version}/Laki-#{version}-#{arch}.dmg"
   name "Laki"
