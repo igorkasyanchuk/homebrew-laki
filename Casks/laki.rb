@@ -2,8 +2,8 @@ cask "laki" do
   arch arm: "arm64", intel: "x64"
 
   on_arm do
-    version "0.115.0"
-    sha256 "94599e9ff62621de2ff62b4d8c8e006262ebbd3a83a965495737311747165c51"
+    version "0.116.0"
+    sha256 "8cf0ec18c0ce938295f5dfad40e0f976e4673f535c31a1a13065c390eeff62ca"
   end
   on_intel do
     version "0.114.0"
